@@ -10,7 +10,7 @@ $$T_{turnaround}=T_{completion} - T_{arrival}$$
 
 * $T_{arrival}$ ist die Ankuftszeit eines Prozesses.
 
-``
+```
 
 Die Turnaroundzeit ist eine Performance Metrik und kann oft mit der Fairnessmetrik in Konflikt stehen.
 
