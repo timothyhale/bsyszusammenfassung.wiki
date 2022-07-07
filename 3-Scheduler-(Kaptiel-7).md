@@ -1,6 +1,6 @@
 ## 3.1 Scheduling Metriken
 
-![formula](https://render.githubusercontent.com/render/math?math=T_{turnaround}=T_{completion} - T_{arrival})
+<img src="https://render.githubusercontent.com/render/math?math=T_{turnaround}=T_{completion} - T_{arrival}">
 
 $$T_{turnaround}=T_{completion} - T_{arrival}$$
 
