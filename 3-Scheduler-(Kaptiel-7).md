@@ -1,5 +1,7 @@
 ## 3.1 Scheduling Metriken
 
+```latex
+
 $$T_{turnaround}=T_{completion} - T_{arrival}$$
 
 * $T_{turnaround}$ ist die Dauer bis ein Prozess fertig gelaufen ist.
@@ -7,6 +9,8 @@ $$T_{turnaround}=T_{completion} - T_{arrival}$$
 * $T_{completion}$ ist die Zeit an welcher ein Prozess fertig geworden ist.
 
 * $T_{arrival}$ ist die Ankuftszeit eines Prozesses.
+
+``
 
 Die Turnaroundzeit ist eine Performance Metrik und kann oft mit der Fairnessmetrik in Konflikt stehen.
 
