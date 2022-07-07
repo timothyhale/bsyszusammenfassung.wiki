@@ -2,6 +2,8 @@
 
 ```latex
 
+![formula](https://render.githubusercontent.com/render/math?math=T_{turnaround}=T_{completion} - T_{arrival})
+
 $$T_{turnaround}=T_{completion} - T_{arrival}$$
 
 * $T_{turnaround}$ ist die Dauer bis ein Prozess fertig gelaufen ist.
