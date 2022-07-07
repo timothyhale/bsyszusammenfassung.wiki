@@ -1,4 +1,4 @@
-# 1 Einleitung Betriebssysteme (Kapitel 2)
+#1 Einleitung Betriebssysteme (Kapitel 2)
 
 The Crux of the Problem: Wie und warum virtualisiert das Betriebssystem seine Ressourcen.
 
